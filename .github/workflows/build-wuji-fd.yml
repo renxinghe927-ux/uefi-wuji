@@ -17,7 +17,7 @@ on:
         default: "wuji-uefi-v1"
 
 env:
-  PRIV_REPO: "1801662994-lang/UniXNU-wuji-artifacts"
+  PRIV_REPO: "renxinghe927-ux/UniXNU-wuji-artifacts"
 
 jobs:
   build:
@@ -36,7 +36,7 @@ jobs:
           set -euo pipefail
           test -n "${GH_TOKEN}" || { echo "::error::ARTIFACTS_TOKEN missing"; exit 1; }
           git config "submodule.Binaries.url" \
-            "https://x-access-token:${GH_TOKEN}@github.com/1801662994-lang/Device-Binaries.git"
+            "https://x-access-token:${GH_TOKEN}@github.com/renxinghe927-ux/Device-Binaries.git"
           git submodule update --init --recursive Binaries
           echo "--- Binaries ---"
           find Binaries -type f | sort
