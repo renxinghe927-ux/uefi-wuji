@@ -19,4 +19,4 @@
 	branch = 67b5686b4419b4cb8caa502711c41815f5279751
 [submodule "Binaries"]
 	path = Binaries
-	url = https://github.com/1801662994-lang/Device-Binaries.git
+	url = https://github.com/renxinghe927-ux/Device-Binaries.git
